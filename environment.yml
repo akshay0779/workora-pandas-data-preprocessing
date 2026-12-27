@@ -1,0 +1,12 @@
+name: pandas-prep-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy>=1.26
+      - pandas>=2.2
+      - jupyterlab>=4.0
+      - ipykernel
